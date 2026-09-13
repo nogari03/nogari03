@@ -11,8 +11,4 @@
 <img src="https://img.shields.io/badge/Docker-FFA500?style=for-the-badge&logo=docker&logoColor=white">
 <img src="https://img.shields.io/badge/Cloud-FFA500?style=for-the-badge&logo=icloud&logoColor=white">
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nogari03&theme=react&bg_color=00000000&hide_border=true&area=true&color=FFA500" width="80%" />
-
 </div>
